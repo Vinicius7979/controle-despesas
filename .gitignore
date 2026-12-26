@@ -14,10 +14,39 @@ target/
 .sts4-cache
 
 ### IntelliJ IDEA ###
-.idea
+.idea/
 *.iws
 *.iml
 *.ipr
+
+### Java / Maven ###
+target/
+out/
+*.class
+*.jar
+*.war
+
+### Environment variables / Secrets ###
+.env
+.env.*
+!.env.example
+
+### Configurações locais com credenciais ###
+
+
+### Logs ###
+*.log
+logs/
+
+### Sistema Operacional ###
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Temporários ###
+*.tmp
+*.swp
+*.bak
 
 ### NetBeans ###
 /nbproject/private/
