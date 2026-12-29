@@ -35,4 +35,10 @@ public class Categoria {
         this.tipoLancamento = dados.tipoLancamento();
     }
 
+    public String toString() {
+        return "Categoria{" +
+                ", nome= '" + nome + '\'' +
+                "}";
+    }
+
 }
