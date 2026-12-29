@@ -4,7 +4,6 @@ import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
-
 import java.util.UUID;
 
 @Getter
@@ -25,7 +24,9 @@ public class Categoria {
     @Column(nullable = false)
     private String nome;
 
-    //private TipoLancamento tipoLancamento;
+    @Enumerated(EnumType.STRING)
+    private TipoLancamento tipoLancamento;
 
+    //public
 
 }
