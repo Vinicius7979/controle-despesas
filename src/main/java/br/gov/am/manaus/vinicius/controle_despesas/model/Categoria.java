@@ -1,6 +1,8 @@
 package br.gov.am.manaus.vinicius.controle_despesas.model;
 
+import br.gov.am.manaus.vinicius.controle_despesas.dto.CategoriaCadastroDTO;
 import jakarta.persistence.*;
+import jakarta.validation.Valid;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -27,6 +29,10 @@ public class Categoria {
     @Enumerated(EnumType.STRING)
     private TipoLancamento tipoLancamento;
 
-    //public
+    public Categoria(@Valid CategoriaCadastroDTO dados) {
+        this.uuid = UUID.randomUUID();
+        this.nome = dados.nome();
+        this.tipoLancamento = dados.tipoLancamento();
+    }
 
 }
