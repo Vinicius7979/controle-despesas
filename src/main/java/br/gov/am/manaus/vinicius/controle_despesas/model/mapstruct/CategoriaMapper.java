@@ -8,4 +8,6 @@ import org.mapstruct.Mapper;
 public interface CategoriaMapper {
 
     Categoria toCategoria(CategoriaResponseDTO categoriaResponseDTO);
+
+    CategoriaResponseDTO toCategoriaResponseDTO(Categoria categoria);
 }

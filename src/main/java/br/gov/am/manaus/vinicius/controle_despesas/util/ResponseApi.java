@@ -8,7 +8,7 @@ import java.time.LocalDateTime;
 import java.util.HashMap;
 import java.util.Map;
 
-public class ResponsApi {
+public class ResponseApi {
 
     public static ResponseEntity<Object> crudResponse(TipoResponse tipoResponse, String mensagem, HttpStatus status, Object dados, URI path) {
         Map<String, Object> map = new HashMap<>();
